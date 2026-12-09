@@ -20,7 +20,7 @@ Technical-Challenges/
 │   ├── Itau/             ← submodule → github.com/Gui25Reis/Itau-Challenge
 │   ├── Novibet/          ← submodule → github.com/Gui25Reis/Novibet-Challenge
 │   ├── Uber/             ← direct folder (migrated from Kings-Study)
-│   └── Doordash/         ← direct folder, contains all coding rounds (Round 1 - iOS Challenge, Round 2 - AI)
+│   └── Doordash/         ← direct folder, contains all coding rounds (Round 1 - iOS Challenge, Round 2 - AI) and the prep kits (PDFs)
 ├── .gitignore
 ├── .gitmodules
 └── README.md
