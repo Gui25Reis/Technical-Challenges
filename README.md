@@ -25,6 +25,7 @@ Centralized repository for technical challenges from selection processes I have 
 | [Uber](Challenges/Uber/) | ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white) | ![Exercise](https://img.shields.io/badge/Exercise-9065B0?style=flat-square&logoColor=white) | N-ary tree boundary traversal |
 | [DoorDash](Challenges/Doordash/) | ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white) | ![Exercise](https://img.shields.io/badge/Exercise-9065B0?style=flat-square&logoColor=white) | Contains the coding rounds from their selection process |
 | Codelitt | ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white) | ![Exercise](https://img.shields.io/badge/Exercise-9065B0?style=flat-square&logoColor=white) | Technical interview questions (Round 1) and a portfolio loader live coding (Round 2). The folder is kept local and not published |
+| Bradesco | ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white) | ![Exercise](https://img.shields.io/badge/Exercise-9065B0?style=flat-square&logoColor=white) | HackerRank assessment for a Senior iOS role: one coding problem and the multiple-choice questions. The folder is kept local and not published |
 
 
 ## Author

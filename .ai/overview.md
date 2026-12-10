@@ -21,7 +21,8 @@ Technical-Challenges/
 │   ├── Novibet/          ← submodule → github.com/Gui25Reis/Novibet-Challenge
 │   ├── Uber/             ← direct folder (migrated from Kings-Study)
 │   ├── Doordash/         ← direct folder, contains all coding rounds (Round 1 - iOS Challenge, Round 2 - AI) and the prep kits (PDFs)
-│   └── Codelitt/         ← direct folder (live coding exercise, Tuist like Uber)
+│   ├── Codelitt/         ← direct folder (live coding exercise, Tuist like Uber)
+│   └── Bradesco/         ← direct folder (HackerRank assessment: coding problem as a Tuist project, plus the multiple-choice questions), kept local via .gitignore
 ├── .gitignore
 ├── .gitmodules
 └── README.md
@@ -49,7 +50,7 @@ Stone, Itau, and Novibet are Git submodules. This means:
 - To make changes to a submodule's code, work inside that submodule's folder and commit there. The parent repo then records the updated pointer via a separate commit.
 - When cloning this repo, run `git submodule update --init` to populate the submodule folders.
 
-Uber, Doordash and Codelitt are **direct folders** — their code lives here, not in a separate repo.
+Uber, Doordash, Codelitt and Bradesco are **direct folders** — their code lives here, not in a separate repo.
 
 ---
 
