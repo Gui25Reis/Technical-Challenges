@@ -90,7 +90,7 @@ flowchart LR
     <td><a href="Challenges/Uber/">Uber</a></td>
     <td><img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift"/></td>
     <td><img src="https://img.shields.io/badge/Exercise-9065B0?style=flat-square&logoColor=white" alt="Exercise"/></td>
-    <td>N-ary tree boundary traversal</td>
+    <td>N-ary tree boundary traversal, plus the <a href="Challenges/Uber/PrepKit.pdf">interview prep kit</a></td>
     <td>
 <details>
 <summary>Stages</summary>
@@ -119,7 +119,7 @@ flowchart LR
     <td><a href="Challenges/Doordash/">DoorDash</a></td>
     <td><img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift"/></td>
     <td><img src="https://img.shields.io/badge/Exercise-9065B0?style=flat-square&logoColor=white" alt="Exercise"/></td>
-    <td>Contains the coding rounds from their selection process</td>
+    <td>Contains the coding rounds and the interview prep kits from their selection process. Study material: <a href="https://www.youtube.com/watch?v=Os8sUysCbHU">Pragmatic System Design (DoorDash Brazil)</a></td>
     <td>
 <details>
 <summary>Stages</summary>
