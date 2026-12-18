@@ -19,7 +19,7 @@ Technical-Challenges/
 │   ├── Stone/            ← submodule → github.com/Gui25Reis/Stone-Challenge
 │   ├── Itau/             ← submodule → github.com/Gui25Reis/Itau-Challenge
 │   ├── Novibet/          ← submodule → github.com/Gui25Reis/Novibet-Challenge
-│   ├── Uber/             ← direct folder (migrated from Kings-Study) and the prep kit (PDF of Uber's public iOS interview guide)
+│   ├── Uber/             ← direct folder (migrated from Kings-Study) the prep kit (PDF of Uber's public iOS interview guide) and PrepKit-Coding.pdf (a general coding-interview guide in Portuguese by github.com/leandromoreira, sent by the recruiter)
 │   ├── Doordash/         ← direct folder, contains all coding rounds (Round 1 - iOS Challenge, Round 2 - AI) and the prep kits (PDFs)
 │   ├── Codelitt/         ← direct folder (live coding exercise, Tuist like Uber)
 │   └── Bradesco/         ← direct folder (HackerRank assessment: coding problem as a Tuist project, plus the multiple-choice questions), kept local via .gitignore

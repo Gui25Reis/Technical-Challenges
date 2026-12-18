@@ -90,7 +90,7 @@ flowchart LR
     <td><a href="Challenges/Uber/">Uber</a></td>
     <td><img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white" alt="Swift"/></td>
     <td><img src="https://img.shields.io/badge/Exercise-9065B0?style=flat-square&logoColor=white" alt="Exercise"/></td>
-    <td>N-ary tree boundary traversal, plus the <a href="Challenges/Uber/PrepKit.pdf">interview prep kit</a></td>
+    <td>N-ary tree boundary traversal, plus the <a href="Challenges/Uber/PrepKit.pdf">interview prep kit</a> and the <a href="Challenges/Uber/PrepKit-Coding.pdf">coding interview guide</a> sent by the recruiter</td>
     <td>
 <details>
 <summary>Stages</summary>
